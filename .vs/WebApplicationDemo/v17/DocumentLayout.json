@@ -1,0 +1,183 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\Documents\\241065 api\\web api\\WebApplicationDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C1A8F233-9DB7-47B5-AE05-CA2A2A34BBE2}|WebApplicationDemo.csproj|c:\\users\\pc\\documents\\241065 api\\web api\\webapplicationdemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C1A8F233-9DB7-47B5-AE05-CA2A2A34BBE2}|WebApplicationDemo.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1A8F233-9DB7-47B5-AE05-CA2A2A34BBE2}|WebApplicationDemo.csproj|c:\\users\\pc\\documents\\241065 api\\web api\\webapplicationdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1A8F233-9DB7-47B5-AE05-CA2A2A34BBE2}|WebApplicationDemo.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1A8F233-9DB7-47B5-AE05-CA2A2A34BBE2}|WebApplicationDemo.csproj|c:\\users\\pc\\documents\\241065 api\\web api\\webapplicationdemo\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C1A8F233-9DB7-47B5-AE05-CA2A2A34BBE2}|WebApplicationDemo.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1A8F233-9DB7-47B5-AE05-CA2A2A34BBE2}|WebApplicationDemo.csproj|c:\\users\\pc\\documents\\241065 api\\web api\\webapplicationdemo\\dal\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1A8F233-9DB7-47B5-AE05-CA2A2A34BBE2}|WebApplicationDemo.csproj|solutionrelative:dal\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1A8F233-9DB7-47B5-AE05-CA2A2A34BBE2}|WebApplicationDemo.csproj|c:\\users\\pc\\documents\\241065 api\\web api\\webapplicationdemo\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1A8F233-9DB7-47B5-AE05-CA2A2A34BBE2}|WebApplicationDemo.csproj|solutionrelative:weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1A8F233-9DB7-47B5-AE05-CA2A2A34BBE2}|WebApplicationDemo.csproj|c:\\users\\pc\\documents\\241065 api\\web api\\webapplicationdemo\\controllers\\todoitemswithsqlcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1A8F233-9DB7-47B5-AE05-CA2A2A34BBE2}|WebApplicationDemo.csproj|solutionrelative:controllers\\todoitemswithsqlcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1A8F233-9DB7-47B5-AE05-CA2A2A34BBE2}|WebApplicationDemo.csproj|c:\\users\\pc\\documents\\241065 api\\web api\\webapplicationdemo\\controllers\\todoitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1A8F233-9DB7-47B5-AE05-CA2A2A34BBE2}|WebApplicationDemo.csproj|solutionrelative:controllers\\todoitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1A8F233-9DB7-47B5-AE05-CA2A2A34BBE2}|WebApplicationDemo.csproj|c:\\users\\pc\\documents\\241065 api\\web api\\webapplicationdemo\\model\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1A8F233-9DB7-47B5-AE05-CA2A2A34BBE2}|WebApplicationDemo.csproj|solutionrelative:model\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1A8F233-9DB7-47B5-AE05-CA2A2A34BBE2}|WebApplicationDemo.csproj|c:\\users\\pc\\documents\\241065 api\\web api\\webapplicationdemo\\dal\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1A8F233-9DB7-47B5-AE05-CA2A2A34BBE2}|WebApplicationDemo.csproj|solutionrelative:dal\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1A8F233-9DB7-47B5-AE05-CA2A2A34BBE2}|WebApplicationDemo.csproj|c:\\users\\pc\\documents\\241065 api\\web api\\webapplicationdemo\\webapplicationdemo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C1A8F233-9DB7-47B5-AE05-CA2A2A34BBE2}|WebApplicationDemo.csproj|solutionrelative:webapplicationdemo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\241065 api\\web api\\WebApplicationDemo\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\PC\\Documents\\241065 api\\web api\\WebApplicationDemo\\WeatherForecast.cs",
+              "RelativeToolTip": "WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T07:52:30.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\241065 api\\web api\\WebApplicationDemo\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\Users\\PC\\Documents\\241065 api\\web api\\WebApplicationDemo\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-09T07:52:28.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\241065 api\\web api\\WebApplicationDemo\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\PC\\Documents\\241065 api\\web api\\WebApplicationDemo\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T06:11:45.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\241065 api\\web api\\WebApplicationDemo\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\PC\\Documents\\241065 api\\web api\\WebApplicationDemo\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-09T06:40:56.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Class.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\241065 api\\web api\\WebApplicationDemo\\DAL\\Class.cs",
+              "RelativeDocumentMoniker": "DAL\\Class.cs",
+              "ToolTip": "C:\\Users\\PC\\Documents\\241065 api\\web api\\WebApplicationDemo\\DAL\\Class.cs",
+              "RelativeToolTip": "DAL\\Class.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T06:12:25.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TodoItemsWithSQLController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\241065 api\\web api\\WebApplicationDemo\\Controllers\\TodoItemsWithSQLController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TodoItemsWithSQLController.cs",
+              "ToolTip": "C:\\Users\\PC\\Documents\\241065 api\\web api\\WebApplicationDemo\\Controllers\\TodoItemsWithSQLController.cs",
+              "RelativeToolTip": "Controllers\\TodoItemsWithSQLController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T06:55:39.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Database.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\241065 api\\web api\\WebApplicationDemo\\DAL\\Database.cs",
+              "RelativeDocumentMoniker": "DAL\\Database.cs",
+              "ToolTip": "C:\\Users\\PC\\Documents\\241065 api\\web api\\WebApplicationDemo\\DAL\\Database.cs",
+              "RelativeToolTip": "DAL\\Database.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T06:41:05.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TodoItemsController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\241065 api\\web api\\WebApplicationDemo\\Controllers\\TodoItemsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TodoItemsController.cs",
+              "ToolTip": "C:\\Users\\PC\\Documents\\241065 api\\web api\\WebApplicationDemo\\Controllers\\TodoItemsController.cs",
+              "RelativeToolTip": "Controllers\\TodoItemsController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAQwCwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T06:34:34.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TodoItem.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\241065 api\\web api\\WebApplicationDemo\\Model\\TodoItem.cs",
+              "RelativeDocumentMoniker": "Model\\TodoItem.cs",
+              "ToolTip": "C:\\Users\\PC\\Documents\\241065 api\\web api\\WebApplicationDemo\\Model\\TodoItem.cs",
+              "RelativeToolTip": "Model\\TodoItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T06:21:08.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WebApplicationDemo.csproj",
+              "DocumentMoniker": "C:\\Users\\PC\\Documents\\241065 api\\web api\\WebApplicationDemo\\WebApplicationDemo.csproj",
+              "RelativeDocumentMoniker": "WebApplicationDemo.csproj",
+              "ToolTip": "C:\\Users\\PC\\Documents\\241065 api\\web api\\WebApplicationDemo\\WebApplicationDemo.csproj",
+              "RelativeToolTip": "WebApplicationDemo.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-25T06:18:36.218Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
